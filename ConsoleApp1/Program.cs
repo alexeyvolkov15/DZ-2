@@ -1,31 +1,29 @@
 ﻿using System;
 
 
-enum BankAccountType
+enum vus
 {
-    текущий,
-    сберегательный
+    КГУ,
+    КАИ,
+    КХТИ
 }
 
-struct BankAccount
+struct worker
 {
-    public int number;
-    public BankAccountType type;
-    public double balance;
+    public string name;
+    public vus VUS;
 }
 
 class Program
 {
     static void Main()
     {
-        BankAccount account;
+        worker worker;
 
-        account.number = 123456;
-        account.type = BankAccountType.текущий;
-        account.balance = 1000000.00;
+        worker.name = "Алексей";
+        worker.VUS = vus.КГУ;
 
-        Console.WriteLine(account.number);
-        Console.WriteLine(account.type);
-        Console.WriteLine(account.balance);
+        Console.WriteLine(worker.name);
+        Console.WriteLine(worker.VUS);
     }
         }
