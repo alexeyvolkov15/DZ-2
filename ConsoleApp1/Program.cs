@@ -1,15 +1,18 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
-namespace ConsoleApp1
+
+enum BankAccount
 {
-    internal class Program
+    текущий,
+    сберегательный 
+}
+
+class Program
+{
+    static void Main()
     {
-        static void Main(string[] args)
-        {
-        }
+        BankAccount account = BankAccount.текущий;
+
+        Console.WriteLine(account);
     }
 }
